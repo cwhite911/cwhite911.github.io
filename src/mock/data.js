@@ -220,6 +220,13 @@ export const tutorialsData = [
   },
   {
     id: nanoid(),
+    img: 'teach-stac.jpg',
+    title: 'Searching and importing STAC data into GRASS with t.stac',
+    meta: 'OpenPlains Learning · 2025 · Sentinel-2 NDVI time series',
+    url: 'https://learning.openplains.com/content/notebooks/stac_tutorial/t_stac_tutorial.html',
+  },
+  {
+    id: nanoid(),
     img: 'teach-geomorph-series.jpg',
     title: 'Geomorphometry with GRASS',
     meta: 'Tutorial series · 2026',
